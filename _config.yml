@@ -1,0 +1,12 @@
+# GitHub Pages — Jekyll config for TorqueIQ legal docs.
+# We use the minimal built-in Cayman theme so the docs render readably
+# without needing to ship any CSS. Apple just needs the URLs to return
+# human-readable content for app review; nothing fancy is required.
+
+title: TorqueIQ — Legal
+description: Privacy Policy and Terms of Service for the TorqueIQ mobile app
+theme: jekyll-theme-cayman
+
+# Strip GitHub Pages's default "View on GitHub" header link (we don't want
+# beta testers / Apple reviewers landing on the repo by accident).
+show_downloads: false
